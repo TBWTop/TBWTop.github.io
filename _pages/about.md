@@ -27,6 +27,8 @@ The following is a list of my (pre)publications.
 
 Teaching Assistant Experiences
 ======
+__2027S: Advanced Mathematics B (II)__ (Lecturer: Professor Jianchun Chu)
+
 __2026F: Advanced Mathematics B (I)__ (Lecturer: Professor Jianchun Chu)
    
 &ensp;&ensp;&ensp;&ensp;Lecture notes can be found here: [Preliminaries](assets/26F_Preliminaries.pdf), [Week1](assets/26F_Week1.pdf), [Week2](assets/26F_Week2.pdf), [Week3](assets/26F_Week3.pdf), [Week4](assets/26F_Week4.pdf), [Week6](assets/26F_Week6.pdf), [Week7](assets/26F_Week7.pdf), [Week8](assets/26F_Week8.pdf), [Week9](assets/26F_Week9.pdf), [Week11](assets/26F_Week11.pdf), [Week12](assets/26F_Week12.pdf), [Week13](assets/26F_Week13.pdf), [Week14](assets/26F_Week14.pdf)
