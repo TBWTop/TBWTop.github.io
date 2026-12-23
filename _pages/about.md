@@ -31,7 +31,7 @@ __2027S: Advanced Mathematics B (II)__ (Lecturer: Professor Jianchun Chu)
    
 &ensp;&ensp;&ensp;&ensp;Lecture notes can be found here: 
 
-__2026F: Advanced Mathematics B (I)__ (Lecturer: Professor Jianchun Chu) [Lecture Notes](assets/26F_Lecture_Notes,pdf)
+__2026F: Advanced Mathematics B (I)__ (Lecturer: Professor Jianchun Chu) [Lecture Notes](assets/26F_Lecture_Notes.pdf)
 
 __2026S: Homology Theory__ (A course in the Enhanced Program for Graduate Study (2026) at BICMR; Lecturer: Professor Yi Xie) [HW Solutions](assets/26S_HW_Sol.pdf)
 
